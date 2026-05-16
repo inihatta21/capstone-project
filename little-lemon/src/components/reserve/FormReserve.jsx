@@ -30,7 +30,7 @@ function FormReserve() {
       await fetch('http://localhost:3000/reserve', {
         method: "POST",
         headers: {
-          "Content-Type": "applicaation/json",
+          "Content-Type": "application/json",
           Accept: "application/json"
         }, body: JSON.stringify(data)
       }).then(() => {

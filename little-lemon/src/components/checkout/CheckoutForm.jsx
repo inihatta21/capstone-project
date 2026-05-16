@@ -122,7 +122,7 @@ function CheckoutForm() {
             {/* right */}
             <section className="d-flex flex-column gap-3">
               <section style={{ width: "113px" }}>
-                <label htmlhtmlFor="cvv" style={{ fontSize: "25px" }}>
+                <label htmlFor="cvv" style={{ fontSize: "25px" }}>
                   CVV
                 </label>
                 <input
